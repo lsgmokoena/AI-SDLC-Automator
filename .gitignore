@@ -1,0 +1,63 @@
+# Token and secrets
+token.txt
+*.token
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+ai-incident-assistant/venv/
+ai-analysis-service/venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Context storage (generated files)
+ai-analysis-service/context_storage/*.md
+
+# Docker volumes
+postgres-data/
+
+# OS
+Thumbs.db
+Desktop.ini
